@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <link rel="stylesheet" href="./style.css" />
+  <body>
+    <div class="audio-modal" id="audioModal">
+      <h3>Включить музыку?</h3>
+      <p>Хотите слушать музыку во время просмотра сайта?</p>
+
+      <button id="allowMusic">Разрешить</button>
+      <button id="denyMusic">Нет, спасибо</button>
+    </div>
+
+    <audio id="music" loop>
+      <source src="./audio/music.mp3" type="audio/mpeg" />
+    </audio>
+
+    <script>
+      const modal = document.querySelector('#audioModal');
+      const music = document.querySelector('#music');
+
+      document.querySelector('#allowMusic').addEventListener('click', () => {
+        music.play();
+        modal.style.display = 'none';
+      });
+
+      document.querySelector('#denyMusic').addEventListener('click', () => {
+        music.play();
+        modal.style.display = 'none';
+      });
+    </script>
+  </body>
+</html>
